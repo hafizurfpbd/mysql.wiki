@@ -8,4 +8,7 @@
 `sql > ALTER TABLE table_name ENGINE = InnoDB;`
 
 ### # MySql - Database Export Command 
-`sql> mysqldump -u User_Name -p Password DB_Name > export.sql`
+`sql> mysqldump -u User_Name -p DB_Name > export.sql`
+
+### # MySql - Database Import Command 
+`sql> mysql -u User_Name -p DB_Name < file.sql`
