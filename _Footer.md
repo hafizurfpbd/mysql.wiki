@@ -6,3 +6,6 @@
 
 ### # MySql - Convert MyISAM to InnoDB Storage Engine
 `sql > ALTER TABLE table_name ENGINE = InnoDB;`
+
+### # MySql - Database Export Command 
+`sql> mysqldump -u User_Name -p Password DB_Name > export.sql`
